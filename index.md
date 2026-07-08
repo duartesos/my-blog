@@ -1,6 +1,6 @@
 ---
-title: My Blog
-subtitle: Thoughts on data science, open-source software, and teaching.
+title: Sofia A. Duarte
+subtitle: Offensive Security, Open Source, and Community
 description: A blog about data science, open-source software, and teaching, powered by MyST Markdown.
 ---
 
@@ -9,13 +9,11 @@ description: A blog about data science, open-source software, and teaching, powe
 ## Subscribe
 
 - [RSS feed](/rss.xml) (or [Atom](/atom.xml))
-- [LinkedIn](https://www.linkedin.com/in/username)
+- [LinkedIn](https://www.linkedin.com/in/sofiaduartesa/)
 
 ---
 
-## Posts
-
-### 2026
+## Recent Posts
 
 ::::{grid} 1 1 2 2
 
